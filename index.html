@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Click Counter</h1>
+    <p><span id="clickCount" style="font-size: 50px; font-weight: bold;">0</span></p>
+    <button id="clickButton" class="button">Click Me</button>
+
+    <script>
+        let clickCount = 0;
+        const counterElement = document.getElementById("clickCount");
+
+        function updateClickCount() {
+            clickCount++;
+            counterElement.textContent = clickCount;
+        };
+
+        // 1. Pegue o elemento do botão
+        const buttonElement = document.getElementById("clickButton");
+        // 2. Adicione o ouvinte de evento ao elemento
+        buttonElement.addEventListener("click", updateClickCount);
+
+    </script>
+</body>
+</html>
